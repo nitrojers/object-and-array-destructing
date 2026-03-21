@@ -67,3 +67,57 @@ console.log( jjjjj [0][0][2])
 console.log( jjjjj [0][1][0])
 console.log( jjjjj [1][0][1])
 console.log( jjjjj [1][1][1])
+
+
+//renaming objet
+const jjj = {
+  nameOne : "jerry",
+  ageOne : 5,
+}
+
+const {nameOne, ageOne} = jjj
+
+const {
+  nameOne : nameTwo,
+  ageOne : ageTwo
+} = jjj
+console.log(ageTwo)
+
+// cloning an array in three ways ( ..., .slice, array.from)
+const native = [ 1, 2, 3, 4]
+
+const firstCopy = [...native]
+const secondCopy = Array.from (native)
+const thirdCopy = firstCopy.slice()
+console.log(firstCopy)
+console.log(secondCopy)
+console.log(thirdCopy)
+// i personally prefer the (...) because it can easily be use for array and objects
+
+// cloning of an object 
+const fc = {
+  firstNa : "jeer",
+  secondNa : "john"
+}
+const copyOne = { ...fc}
+console.log(copyOne)
+
+//merging array
+const nativ = [ 1, 2, 3, 4]
+const nati = [ 12, 34]
+const nat = [ 123]
+
+const firstMerge = [...nativ, ...nat, ...nati]
+console.log(firstMerge)
+
+//merging object 
+const fic = {
+  firstNa : "jeer",
+  secondNa : "john"
+}
+const fir = {
+  firstNa : "gear",
+  secondNa : "johnson"
+}
+const objMerge = {...fic,...fir}
+console.log(objMerge)
